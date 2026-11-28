@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>ROSBeacon</title>
+    <script>
+      // Apply the saved theme before first paint (no flash).
+      try {
+        const t = localStorage.getItem('rosbeacon.theme')
+        document.documentElement.dataset.theme =
+          t || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+      } catch { document.documentElement.dataset.theme = 'dark' }
+    </script>
+    <script type="module" crossorigin src="./assets/index-BR-lWjKi.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-DK3Fl9T5.js">
+    <link rel="modulepreload" crossorigin href="./assets/normal.report-BLXz1Cuy.js">
+    <link rel="modulepreload" crossorigin href="./assets/source-CER6c2Rw.js">
+    <link rel="modulepreload" crossorigin href="./assets/octomap-Du5J9kNx.js">
+    <link rel="modulepreload" crossorigin href="./assets/_plugin-vue_export-helper-BKCQUagL.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BGAm7ErJ.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
